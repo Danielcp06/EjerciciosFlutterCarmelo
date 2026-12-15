@@ -1,7 +1,5 @@
-
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-
 import 'mock_data.dart';
 
 class SegundaPantalla extends StatelessWidget {
